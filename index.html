@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <img
+    class="youtube-logo"
+    src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg"
+    alt="YouTube Logo"
+    style="width: 120px; height: auto; max-height: 40px;"
+    >
+        <input type="text" placeholder="Search">
+        <button>Search</button>
+        <span>👤</span>
+    </header>
+    <div class="sidebar">
+
+    <a href="#" class="side-item active">
+        <span>🏠</span> Home
+    </a>
+
+    <a href="#" class="side-item">
+        <span>🎬</span> Shorts
+    </a>
+
+    <a href="#" class="side-item">
+        <span>📺</span> Subscriptions
+    </a>
+
+    <hr>
+
+    <a href="#" class="side-item">
+        <span>👤</span> You
+    </a>
+
+    <a href="#" class="side-item">
+        <span>🕒</span> History
+    </a>
+
+</div>
+<style>
+.sidebar {
+    width: 250px;
+    height: calc(100vh - 65px);
+    background-color: #f9f9f9;
+    position: fixed;
+    top: 65px;
+    left: 0;
+    padding: 10px 0;
+    box-sizing: border-box;
+}
+
+.side-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 15px;
+    margin-bottom: 8px;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.side-item span {
+    font-size: 14px;
+}
+
+.side-item:hover,
+.side-item.active {
+    background-color: #eeeeee;
+}
+</style>
+
+    <main class="main-content">
+
+<div class="category-bar">
+    <button class="active">All</button>
+    <button>Music</button>
+    <button>Mixes</button>
+    <button>Music Industry</button>
+    <button>Indian Pop Music</button>
+    <button>ATEEZ</button>
+    <button>Pakistani Dramas</button>
+    <button>Indie Pop Music</button>
+    <button>Live</button>
+    <button>Religious Recitation</button>
+    <button>Technology</button>
+    <button>Gaming</button>
+    <button>Education</button>
+</div>
+        <h2>Recommended Videos</h2>
+
+        <div class="video-grid">
+
+            <div class="video-card">
+                <img src="images/thumbnail1.jpg.jpeg" alt="Video Thumbnail">
+                <h3>Government: Innocent or Authoritarian?</h3>
+                <p>The Debate Room</p>
+                <small>120K views • 2 days ago</small>
+            </div>
+
+            <div class="video-card">
+             <img src="images/thumbnail2.jpg.jpeg" alt="Video Thumbnail">
+                <h3>Funny Team Moments – Try Not to Laugh!</h3>
+                <p>Fun Zone</p>
+                <small>85K views • 1 week ago</small>
+            </div>
+
+            <div class="video-card">
+             <img src="images/thumbnail3.jpg.jpeg" alt="Video Thumbnail">              <h3>Technology Trends</h3>
+                <h3>Luck vs Hard Work: Secret of Success</h3>
+                <p>Mindset Matters</p>            
+                <small>250K views • 3 days ago</small>
+            </div>
+
+            <div class="video-card">
+             <img src="images/thumbnail4.jpg.jpeg" alt="Video Thumbnail">
+                <h3>5 Best Video Editing Hacks for Beginners</h3>
+                <p>Creative Edits</p>
+                <small>50K views • 5 days ago</small>
+            </div>
+
+            <div class="video-card">
+                <img src="images/thumbnail5.jpg.jpeg" alt="Video Thumbnail">
+                <h3>Master Your Emotions – Powerful Life Lessons</h3>
+                <p>Self Growth Hub</p>
+                <small>90K views • 4 days ago</small>
+            </div>
+
+            <div class="video-card">
+             <img src="images/thumbnail6.jpg.jpeg" alt="Video Thumbnail">
+                <h3>LinkedIn Secret Tips to Grow Your Career</h3>
+                <p>Career Boost</p>
+                <small>180K views • 1 month ago</small>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>

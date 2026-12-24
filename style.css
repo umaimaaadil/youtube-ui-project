@@ -1,0 +1,218 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+}
+
+/* Header */
+.header {
+    height: 65px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header h2 {
+    color: red;
+    font-size: 25px;
+}
+
+.header input {
+    width: 40%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    font-size: 15px;
+}
+
+.header button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 20px;
+    background-color: #eeeeee;
+    cursor: pointer;
+}
+
+.header span {
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 200px;
+    height: calc(100vh - 65px);
+    background-color: white;
+    position: fixed;
+    left: 0;
+    padding: 15px 10px;
+}
+
+.side-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 15px;
+    margin-bottom: 8px;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.side-item span {
+    font-size: 22px;
+}
+
+.side-item:hover,
+.side-item.active {
+    background-color: #eeeeee;
+}
+
+/* Main Content */
+.main-content {
+    margin-left: 250px;
+    padding: 20px;
+}
+
+.main-content h2 {
+    margin-bottom: 20px;
+}
+
+/* Video Grid */
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.video-card {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.video-card:hover {
+    transform: translateY(-5px);
+}
+
+.video-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.video-card h3 {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.video-card p {
+    color: #606060;
+    margin-bottom: 5px;
+}
+
+.video-card small {
+    color: #777;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .video-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .header {
+        padding: 0 10px;
+    }
+
+    .header input {
+        width: 35%;
+    }.youtube-logo {
+    width: 120px;
+    height: auto;
+}
+
+}
+/* YouTube Logo Size */
+.header .youtube-logo {
+    width: 120px !important;
+    height: 40px !important;
+    max-height: 40px;
+    object-fit: contain;
+    display: block;
+}
+
+/* YouTube Category Menu */
+.category-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 10px 0 20px;
+    position: sticky;
+    top: 65px;
+    background-color: #f9f9f9;
+    z-index: 5;
+}
+
+.category-bar button {
+    background-color: #eeeeee;
+    color: #222;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.category-bar button:hover {
+    background-color: #dddddd;
+}
+
+.category-bar button.active {
+    background-color: #0f0f0f;
+    color: white;
+}
+
+.category-bar::-webkit-scrollbar {
+    display: none;
+}
+
